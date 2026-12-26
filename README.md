@@ -5,5 +5,9 @@
 <div align="center"> <details>
 <summary>♪〜</summary>
   
-wip
+<p align="center">
+  <a href="https://github.com/kittinan/spotify-github-profile">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=313ydyozdrshu47tzd7ouelv7ubm&cover_image=true&theme=novatorem&show_offline=true&background_color=474747&interchange=true&profanity=false&hide_remaster=false&bar_color=363636&bar_color_cover=false">
+  </a>
+</p>
 </details>
