@@ -14,5 +14,6 @@
 <div align="center"> <details>
 <summary>☯</summary>
 
-wip
+ nominations. <br>
+ <a href="https://github.com/SPECTERS-PUPPETS">@SPECTERE-PUPPET</a>
 </details>
