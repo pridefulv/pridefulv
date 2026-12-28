@@ -16,5 +16,4 @@
 
  nominations. <br>
  <a href="https://github.com/SPECTERS-PUPPETS">@SPECTERE-PUPPET</a>
- as pt's uu!wifies <br>
 </details>
